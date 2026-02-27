@@ -1,6 +1,6 @@
 # Toasty
 
-**Turn your laptop into a space heater.** Perfect for cold offices and freezing meeting rooms.
+**Turn your laptop into a personal heater.** Perfect for cold offices and freezing meeting rooms.
 
 Toasty is a Chrome extension that generates controlled CPU load to warm up your laptop. Slide from 0 (idle) to 10 (all cores at 100%) and let your machine double as a hand warmer.
 
