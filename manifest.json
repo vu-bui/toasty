@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Toasty",
+  "version": "1.0.0",
+  "description": "Turn your laptop into a space heater. Perfect for cold offices and freezing meeting rooms.",
+  "permissions": ["offscreen", "storage"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Toasty - Warm up your workspace"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
