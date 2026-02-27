@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Toasty",
   "version": "1.0.0",
-  "description": "Turn your laptop into a space heater. Perfect for cold offices and freezing meeting rooms.",
+  "description": "Turn your laptop into a personal heater. Perfect for cold offices and freezing meeting rooms.",
   "permissions": ["offscreen", "storage", "alarms"],
   "background": {
     "service_worker": "background.js"
