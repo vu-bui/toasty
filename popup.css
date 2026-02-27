@@ -143,6 +143,38 @@ body {
   color: #e63946;
 }
 
+/* ---- Power button ---- */
+.power-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: none;
+  background: #252540;
+  color: #555;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.power-btn:hover {
+  background: #2a2a45;
+  color: #888;
+}
+
+.power-btn.on {
+  background: #3a1a1a;
+  color: #ef4444;
+  box-shadow: 0 0 8px rgba(239, 68, 68, 0.25);
+}
+
+.power-btn.on:hover {
+  background: #4a2020;
+  color: #ff6b6b;
+}
+
 input[type="range"] {
   -webkit-appearance: none;
   appearance: none;
@@ -219,4 +251,115 @@ input[type="range"]:active::-webkit-slider-thumb {
   text-transform: uppercase;
   letter-spacing: 0.5px;
   transition: color 0.3s ease;
+}
+
+.status-countdown {
+  font-size: 11px;
+  font-weight: 600;
+  color: #ff9500;
+  font-variant-numeric: tabular-nums;
+  margin-left: 2px;
+}
+
+/* ---- Timer ---- */
+.timer-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.timer-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.timer-input-group {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  transition: opacity 0.2s ease;
+}
+
+.timer-input-group.disabled {
+  opacity: 0.35;
+  pointer-events: none;
+}
+
+.timer-input-group input[type="number"] {
+  width: 48px;
+  padding: 3px 4px;
+  font-size: 12px;
+  font-family: inherit;
+  font-variant-numeric: tabular-nums;
+  color: #e0e0e0;
+  background: #252540;
+  border: 1px solid #333355;
+  border-radius: 5px;
+  outline: none;
+  text-align: center;
+  -moz-appearance: textfield;
+}
+
+.timer-input-group input[type="number"]::-webkit-inner-spin-button,
+.timer-input-group input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.timer-input-group input[type="number"]:focus {
+  border-color: #ff9500;
+}
+
+.timer-unit {
+  font-size: 11px;
+  color: #555;
+}
+
+/* Toggle switch */
+.timer-toggle {
+  position: relative;
+  width: 32px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.timer-toggle input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.timer-toggle-slider {
+  position: absolute;
+  inset: 0;
+  background: #252540;
+  border-radius: 9px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.timer-toggle-slider::before {
+  content: '';
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  left: 2px;
+  top: 2px;
+  background: #666;
+  border-radius: 50%;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.timer-toggle input:checked + .timer-toggle-slider {
+  background: #2a3a2a;
+}
+
+.timer-toggle input:checked + .timer-toggle-slider::before {
+  transform: translateX(14px);
+  background: #4ade80;
 }
